@@ -1,0 +1,13 @@
+MUSICA (todas con licencia CC0 / dominio publico, de OpenGameArt.org; no exigen credito, pero se agradece)
+  menu.ogg, resultados.ogg  - "Desert_mystic (dynastic Egyptian theme)" por PolygonDan   https://opengameart.org/content/desertmystic-dynastic-egyptian-theme-cc0
+  hub.ogg                   - "Desert theme" (caravan) por yd                            https://opengameart.org/content/desert-theme
+  carrera1.ogg              - "Eastern Arctic Dubstep" por VishwaJai                      https://opengameart.org/content/eastern-arctic-dubstep
+  carrera2.ogg              - "Desert Loop" por iamoneabe                                 https://opengameart.org/content/desert-loop
+  (la musica se ha normalizado de volumen y convertido a OGG con tools/preparar_musica.sh)
+
+EFECTOS DE SONIDO: originales, sintetizados con tools/hacer_sonidos.py (sin licencias de terceros).
+
+MOTOR DE LOS KARTS: bucles "racing car engine sound loops" por domasx2 (CC0, a partir de un sonido de dominio publico de pdsounds.org)
+  https://opengameart.org/content/racing-car-engine-sound-loops   (motor_0..2 originales; motor_3..5 remuestreados mas agudos con tools/preparar_motor.py)
+
+  carrera3.ogg              - "Suez Crisis" por Spring Spring (Julie Damsgaard), tomado con la licencia CC0   https://opengameart.org/content/suez-crisis
